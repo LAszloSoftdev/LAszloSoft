@@ -1,8 +1,8 @@
-# AI Governance – LAszloSoft (veřejný repozitář)
+# AI Governance – LAszloSoft (public repository)
 
-AI agenti, kteří pracují v tomto repozitáři v rámci týmu LAszloSoft, se řídí společnou interní AI Governance LAszloSoft. Pro tento veřejný repozitář navíc platí:
+AI agents working in this repository as part of the LAszloSoft team follow the shared internal LAszloSoft AI Governance. For this public repository, the following also applies:
 
-- Repozitář je veřejný a pod licencí AGPL-3.0. Vše, co se sem zapíše, je veřejné.
-- Nepatří sem neveřejná obchodní logika, interní infrastruktura, osobní údaje, tajemství ani odkazy na neveřejné interní dokumenty.
-- Každé zveřejnění vyžaduje rozhodnutí Product Ownera a kontrolu licence a důvěrnosti.
-- AI agenti mohou navrhovat změny jen přes pull request. Merge provádí člověk.
+- The repository is public and licensed under AGPL-3.0. Everything written here is public.
+- Non-public business logic, internal infrastructure, personal data, secrets and links to non-public internal documents do not belong here.
+- Every publication requires a Product Owner decision and a license and confidentiality check.
+- AI agents may propose changes only through pull requests. Merges are performed by a human.
